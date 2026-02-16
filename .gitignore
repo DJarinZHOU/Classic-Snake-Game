@@ -1,0 +1,24 @@
+# Python compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+.conda/
+
+# Distribution / Packaging
+dist/
+build/
+*.spec
+
+# VS Code
+.vscode/
+
+# Logs and runtime data
+*.log
+highscore.txt
