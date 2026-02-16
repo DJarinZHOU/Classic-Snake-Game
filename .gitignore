@@ -12,7 +12,6 @@ ENV/
 .conda/
 
 # Distribution / Packaging
-dist/
 build/
 *.spec
 
